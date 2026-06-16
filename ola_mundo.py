@@ -1,6 +1,2 @@
-print('Olá mundo')
-print('Olá mundo')
-print('Olá mundo')
-print('Olá mundo')
-print('Olá mundo')
-print('Olá mundo')
+for i in range(6):
+    print('Olá mundo')
